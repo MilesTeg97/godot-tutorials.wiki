@@ -10,4 +10,5 @@ Welcome to the godot-tutorials wiki!
 * [Sandboxpg](Sandboxpg)
 
 # Hosting
-* https://github.com/DmitryScaletta/free-heroku-alternatives
+* https://github.com/MilesTeg97/free-heroku-alternatives
+_todo_: add https://dosei.ai/pricing , https://www.scaledynamics.com/en/
